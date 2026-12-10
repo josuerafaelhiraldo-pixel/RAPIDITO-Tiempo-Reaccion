@@ -1,0 +1,2 @@
+# Tick de 1 ms para leer los botones con la misma resolucion que millis()
+CONFIG_FREERTOS_HZ=1000
